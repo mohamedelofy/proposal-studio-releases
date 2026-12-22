@@ -1,6 +1,7 @@
 {
-  "Version": "6.6.0",
-  "DownloadZipUrl": "https://github.com/mohamedelofy/proposal-studio-releases/releases/download/v6.6/ProposalStudio_v6.6_Protected_Setup.zip",
-  "ReleaseNotes": "Proposal Studio v6.6 PRO — GitHub Auto-Update enabled, Supabase licensing, Smart Library Sync, Emerald Quotation Reference Sheet, and full AutoCAD 2024 stability fixes.",
+  "Version": "7.0.0",
+  "DownloadZipUrl": "https://github.com/mohamedelofy/proposal-studio-releases/releases/download/v7.0/ProposalStudio_v7.0_AutoCAD_2021-2024.zip",
+  "DownloadZipUrlNet8": "https://github.com/mohamedelofy/proposal-studio-releases/releases/download/v7.0/ProposalStudio_v7.0_AutoCAD_2025-2028.zip",
+  "ReleaseNotes": "Proposal Studio v7.0 PRO — Full multi-version support for AutoCAD 2021-2024 (.NET 4.8) and AutoCAD 2025-2028 (.NET 8.0), automatic version-matched GitHub updates, Smart Library Sync, and Emerald Quotation Reference Sheet.",
   "Mandatory": false
 }
